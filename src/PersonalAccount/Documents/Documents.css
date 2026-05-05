@@ -1,0 +1,76 @@
+.myDocuments__Div {
+    border: 1px solid black;
+    border-radius: 14px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px
+}
+.myDocuments__Title {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 5px
+}
+.myDocuments__Title img {
+    width: 60px;
+    height: 60px;
+}
+.myDocuments__Title div {
+    font-size: 32px;
+    font-weight: 700;
+}
+.setDocuments {
+    display: flex;
+    flex-direction: row;
+    gap: 20px
+}
+.setDocuments__Text {
+    font-size: 23px;
+    font-weight: 700;
+}
+.setDocuments__SettedText {
+    font-size: 25px;
+    font-weight: 700;
+}
+.setDocuments__SettedDocumentDiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    padding: 10px
+}
+.setDocuments__DateDownloads {
+    display: flex;
+    align-items: center;
+    gap: 50px
+}
+.setDocuments__DateDownloads img {
+    height: 24px;
+    width: 24px;
+}
+.setDocuments__SettedDocumentAbout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px
+}
+.setDocuments__SettedDocumentAbout img {
+    width: 37px;
+    height: 37px;
+}
+.setDocuments__SettedDocumentAboutName {
+    font-size: 20px;
+    font-weight: 700;
+}
+.setDocuments__Date {
+    font-size: 19;
+    font-weight: 600;
+}
+.setDocuments__SettedDocumentWrapperDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}

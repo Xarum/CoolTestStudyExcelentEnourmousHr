@@ -1,0 +1,84 @@
+.myVacancies__Div {
+    border: 1px solid black;
+    border-radius: 14px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px
+}
+.myVacancies__Title {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 5px;
+}
+.myVacancies__Title img {
+    width: 60px;
+    height: 60px;
+}
+.myVacancies__Title div {
+    font-size: 32px;
+    font-weight: 700;
+}
+.myVacancies__VacancyDiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    padding: 10px;
+}
+.myVacancies__VacancyFile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+.myVacancies__VacancyFileDiv {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
+}
+.myVacancies__VacancyFileDiv img {
+    height: 24px;
+    width: 24px;
+}
+.myVacancies__VacancyFile img {
+    width: 24px;
+    height: 24px;
+}
+.myVacancies__VacancyTitleText {
+    font-size: 20px;
+    font-weight: 700;
+}
+.myVacancies__VacancyTitle {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+.myVacancies__VacancyFileText {
+    font-size: 16px;
+    font-weight: 700;
+}
+.myVacancies__VacancyStatusPending {
+    width: 20%;
+    text-align: center;
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: rgb(196, 195, 194);
+}
+.myVacancies__VacancyStatusDeclined {
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: rgb(238, 238, 238);
+}
+.myVacancies__VacanciesWrapperDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+.myVacancies_VacancyType {
+    width: 20%;
+}

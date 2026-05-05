@@ -1,0 +1,87 @@
+.cardItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 525px;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px 20px 10px 20px;
+    min-height: 112px;
+}
+
+.emptyImg {
+    border-radius: 50%;
+    background-color: rgb(218, 218, 218);
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+}
+
+.subCardDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px
+}
+
+.cardDetailsTitle {
+    color: black;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.cardDetails__extended {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px
+}
+
+.cardItemButtonDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardItemButton {
+    font-size: 20px;
+    background: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.cardItemButton:hover {
+    background-color: rgb(193, 22, 34);
+    border: 2px solid white;
+    color: white
+}
+
+.cardDetailsDep {
+    font-weight: 500;
+}
+
+.cardDetails__salary img {
+    width: 26px;
+    height: 26px;
+}
+
+.cardDetails__salary {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 5px
+}
+
+.cardDetails__workHours {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 5px;
+}
+
+.cardDetails__workHours img {
+    width: 26px;
+    height: 26px;
+}

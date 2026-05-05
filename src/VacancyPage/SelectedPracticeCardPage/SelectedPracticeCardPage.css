@@ -1,0 +1,14 @@
+.selectedPracticeDesc {
+    min-width: 40%;
+    margin-left: 50px;
+}
+.selectedPracticeAppDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 450px;
+}
+
+.selectedPracticeApp {
+    font-size: 30px;
+}

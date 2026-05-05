@@ -1,0 +1,39 @@
+.headerDiv {
+    background-color: rgb(193, 22, 34);
+    width: 65%;
+    margin: auto;
+    padding: 0px 35px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    font-weight: 600;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 40px;
+}
+img {
+    width: 70px;
+}
+.headerItems {
+    gap: 35px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.phoneNumber {
+    border: 1px solid white;
+    padding: 8px;
+    border-radius: 50px;
+}
+a {
+    text-decoration: none;
+    color: white
+}
+a:hover {
+    color: black
+}

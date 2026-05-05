@@ -1,0 +1,116 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "login": "Xarum",
+            "password": "blablabla",
+            "name": "Иван",
+            "surname": "Иванович",
+            "patronymic": "Иванович",
+            "birthdate": "10.01.2004",
+            "email": "example@mail.ru",
+            "phone": "+79991486767",
+            "telegram": "@User",
+            "documents": [
+                {
+                    "title": "Паспорт",
+                    "file": "паспорт.pdf",
+                    "date": "20.05.2024"
+                },
+                {
+                    "title": "СНИЛС",
+                    "file": "СНИЛС.pdf",
+                    "date": "21.06.2025"
+                }
+            ],
+            "applications": [
+                {
+                    "type": "vacancy",
+                    "title": "Frontend Developer",
+                    "file": "Резюме.pdf",
+                    "fileWeight": "120КБ",
+                    "description": "Я такой-то пацан умею такое-то",
+                    "date": "22.05.2024",
+                    "status": "На рассмотрении"
+                },
+                {
+                    "type": "vacancy",
+                    "title": "HR-Manager",
+                    "file": "РезюмеМоё.pdf",
+                    "fileWeight": "152КБ",
+                    "description": "Я крутой hr ",
+                    "date": "22.02.2022",
+                    "status": "Одобрено"
+                },
+                {
+                    "type": "practice",
+                    "title": "IT-практика",
+                    "studyPlace": "учусь тута",
+                    "date": "22.05.2024",
+                    "status": "На рассмотрении"
+                },
+                {
+                    "type": "practice",
+                    "title": "HR-практика",
+                    "studyPlace": "учусь тута",
+                    "date": "22.02.2022",
+                    "status": "Одобрено"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "login": "Xarum",
+            "password": "blablabla",
+            "name": "Иван",
+            "surname": "Иванович",
+            "patronymic": "Иванович",
+            "birthdate": "10.01.2004",
+            "email": "example@mail.ru",
+            "phone": "+79991486767",
+            "telegram": "@User",
+            "documents": [
+                {
+                    "Паспорт": {
+                        "file": "паспорт.pdf",
+                        "date": "20.05.2024"
+                    }
+                },
+                {
+                    "СНИЛС": {
+                        "file": "СНИЛС.pdf",
+                        "date": "21.06.2025"
+                    }
+                }
+            ],
+            "vacancies": {
+                "Frontend Developer": {
+                    "file": "Резюме.pdf",
+                    "fileWeight": "120КБ",
+                    "description": "Я такой-то пацан умею такое-то",
+                    "date": "22.05.2024",
+                    "status": "На рассмотрении"
+                },
+                "HR-Manager": {
+                    "file": "РезюмеМоё.pdf",
+                    "fileWeight": "152КБ",
+                    "description": "Я крутой hr ",
+                    "date": "22.02.2022",
+                    "status": "Одобрено"
+                }
+            },
+            "practices": {
+                "IT-практика": {
+                    "studyPlace": "учусь тута",
+                    "date": "22.05.2024",
+                    "status": "На рассмотрении"
+                },
+                "HR-Manager": {
+                    "studyPlace": "учусь тута",
+                    "date": "22.02.2022",
+                    "status": "Одобрено"
+                }
+            }
+        }
+    ]
+}

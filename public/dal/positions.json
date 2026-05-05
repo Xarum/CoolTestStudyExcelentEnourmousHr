@@ -1,0 +1,128 @@
+{
+  "positions": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "salary": 150000,
+      "workHours": 40,
+      "info": {
+        "description": "Разработка пользовательских интерфейсов на React. Требуется знание TypeScript, HTML/CSS, опыт работы с REST API. Разработка пользовательских интерфейсов на React. Требуется знание TypeScript, HTML/CSS, опыт работы с REST API. Разработка пользовательских интерфейсов на React.",
+        "duties": "Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, ",
+        "workForm": "Полная",
+        "exp": 1,
+        "level": "Middle",
+        "requirments": [
+          "JS",
+          "React",
+          "Git",
+          "Docker"
+        ],
+        "place": "г.Абакан ул. Пушкина, 196л",
+        "date": "22 мая 2024"
+      },
+      "dep": "ИТ-производство",
+      "opened": true,
+      "src": "https://quasa.io/storage/photos/%D0%A4%D0%BE%D1%82%D0%BE%20Gangadhar/2ergegrtgrtthrthjr.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Backend Developer",
+      "salary": 160000,
+      "workHours": 40,
+      "info": {
+        "description": "Разработка пользовательских интерфейсов на React. Требуется знание TypeScript, HTML/CSS, опыт работы с REST API. Разработка пользовательских интерфейсов на React. Требуется знание TypeScript, HTML/CSS, опыт работы с REST API. Разработка пользовательских интерфейсов на React.",
+        "duties": "Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, Делать круто, ",
+        "workForm": "Частичная",
+        "exp": 1,
+        "level": "Senior",
+        "requirments": [
+          "Ruby",
+          "React",
+          "Git",
+          "Docker",
+          "JS",
+          "Express"
+        ],
+        "place": "г.Абакан ул. Пушкина, 196л",
+        "date": "22 мая 2024"
+      },
+      "dep": "ИТ-производство",
+      "opened": false,
+      "src": "https://quasa.io/storage/photos/%D0%A4%D0%BE%D1%82%D0%BE%20Gangadhar/2ergegrtgrtthrthjr.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Fullstack Developer",
+      "salary": 180000,
+      "workHours": 40,
+      "description": "Разработка как фронтенда, так и бэкенда. Требуется опыт работы с React, Node.js, MongoDB/PostgreSQL.",
+      "dep": "ИТ-производство",
+      "opened": true,
+      "src": "https://i.pinimg.com/originals/95/1d/18/951d18afb2662c29a0c162043bebaf49.png"
+    },
+    {
+      "id": 4,
+      "title": "HR Manager",
+      "salary": 90000,
+      "workHours": 35,
+      "description": "Управление персоналом, проведение собеседований, адаптация сотрудников. Требуется знание ТК РФ и опыт в HR.",
+      "dep": "Отдел кадров и управления персоналом",
+      "opened": true,
+      "src": "https://avatars.mds.yandex.net/i?id=450a4be0be571400cbc293f2fd35371c_l-12632677-images-thumbs&n=13"
+    },
+    {
+      "id": 5,
+      "title": "Product Manager",
+      "salary": 170000,
+      "workHours": 40,
+      "description": "Управление продуктом, анализ рынка, постановка задач команде. Требуется опыт в IT и знание Agile/Scrum.",
+      "dep": "Проектно-аналитический цех",
+      "opened": true
+    },
+    {
+      "id": 6,
+      "title": "QA Engineer",
+      "salary": 110000,
+      "workHours": 40,
+      "description": "Тестирование веб-приложений, написание автотестов. Требуется знание Jest, Cypress, опыт ручного тестирования.",
+      "dep": "Цех качества и автоматизации",
+      "opened": false
+    },
+    {
+      "id": 7,
+      "title": "DevOps Engineer",
+      "salary": 170000,
+      "workHours": 40,
+      "description": "Настройка CI/CD, управление серверами, контейнеризация (Docker, Kubernetes). Требуется опыт с облачными платформами.",
+      "dep": "Цех качества и автоматизации",
+      "opened": false
+    },
+    {
+      "id": 8,
+      "title": "UI/UX Designer",
+      "salary": 120000,
+      "workHours": 35,
+      "description": "Дизайн интерфейсов, создание прототипов, исследование пользовательского опыта. Требуется знание Figma и Adobe Creative Suite.",
+      "dep": "Проектно-аналитический цех",
+      "opened": false
+    },
+    {
+      "id": 9,
+      "title": "Data Scientist",
+      "salary": 190000,
+      "workHours": 40,
+      "description": "Анализ данных, построение моделей машинного обучения. Требуется знание Python, pandas, scikit-learn, TensorFlow.",
+      "dep": "Проектно-аналитический цех",
+      "opened": false
+    },
+    {
+      "id": 10,
+      "title": "Sales Manager",
+      "salary": 80000,
+      "workHours": 40,
+      "description": "Продажа IT-услуг, поиск клиентов, ведение переговоров. Требуется опыт в B2B продажах и знание CRM систем.",
+      "dep": "Цех продаж и развития",
+      "opened": false
+    }
+  ]
+}

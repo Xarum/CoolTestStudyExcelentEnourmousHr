@@ -1,0 +1,62 @@
+.formItems {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1px solid black;
+    padding: 25px;
+    border-radius: 15px;
+}
+input[type=text], input[type=email] {
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 15px;
+    border: 1px solid rgb(137, 137, 137)
+}
+.checkboxTitle {
+    font-size: 15px;
+}
+.checkboxDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.practiceForm {
+    max-width: 400px;
+}
+input::placeholder {
+  color: #777777;
+  font-size: 15px;
+  font-style: Arial;
+}
+.acceptTerms {
+    font-size: 13px;
+}
+.acceptTerms a {
+    color: #0073e6;
+    text-decoration: none;
+}
+.acceptTerms a:hover {
+    border-bottom: 1px solid #0073e6;
+}
+.formTitle {
+    font-size: 28px;
+}
+.formTitleDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+.formSubmitBtn {
+    width: 100%;
+    margin: auto;
+    background-color: rgb(193, 22, 34);
+    color: white;
+    font-size: 20px;
+    padding: 10px 35px;
+    border: 1px solid rgb(161, 161, 161);
+    border-radius: 20px;
+    margin-top: 20px;
+}
